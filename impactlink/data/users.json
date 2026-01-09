@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "demo@aerovia.com",
+      "password": "aerovia123",
+      "role": "volunteer",
+      "name": "Demo User",
+      "skills": ["teaching", "fundraising", "content-writing"],
+      "location": "Mumbai",
+      "interests": ["education", "environment"],
+      "availability": "weekends",
+      "profileComplete": true
+    },
+    {
+      "id": 2,
+      "email": "ngo@greenearth.org",
+      "password": "aerovia123",
+      "role": "ngo",
+      "name": "Green Earth Foundation",
+      "skills": ["environmental-education", "tree-planting"],
+      "location": "Delhi",
+      "interests": ["environment", "sustainability"],
+      "availability": "weekdays",
+      "profileComplete": true
+    }
+  ]
+}

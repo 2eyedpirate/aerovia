@@ -1,0 +1,16 @@
+{
+  "matches": [
+    {
+      "volunteerId": 1,
+      "opportunityId": 1,
+      "score": 92,
+      "reasoning": "Perfect location match (Delhi) + weekend availability aligns perfectly. Your teamwork skills are exactly what we need for group planting events."
+    },
+    {
+      "volunteerId": 1,
+      "opportunityId": 2,
+      "score": 78,
+      "reasoning": "Strong teaching skills match our tutoring needs. Consider traveling to Mumbai or look for Delhi-based education opportunities."
+    }
+  ]
+}

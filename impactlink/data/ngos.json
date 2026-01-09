@@ -1,0 +1,21 @@
+{
+  "ngos": [
+    {
+      "id": 1,
+      "name": "Green Earth Foundation",
+      "description": "Planting trees and environmental education across India",
+      "location": "Delhi",
+      "requiredSkills": ["fundraising", "environmental-education", "content-writing"],
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400"
+    },
+    {
+      "id": 2,
+      "name": "Teach For India",
+      "description": "Quality education for underprivileged children",
+      "location": "Mumbai",
+      "requiredSkills": ["teaching", "curriculum-development"],
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400"
+    }
+  ]
+}
+
